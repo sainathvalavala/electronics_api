@@ -1,0 +1,574 @@
+{
+  "gadgets": [
+    {
+      "id": 1,
+      "category": "laptops",
+      "name": "Dell Inspiron 15 Laptop",
+      "brand": "Dell",
+      "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/inspiron-notebooks/15-3530-intel/media-gallery/silver-plastic/notebook-inspiron-15-3530-nt-plastic-silver-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&wid=4535&hei=3009&qlt=100,1&resMode=sharp2&size=4535,3009&chrss=full&imwidth=5000",
+      "price": 62990,
+      "discountPrice": 55990,
+      "description": "15.6-inch laptop with Intel i5 12th Gen processor, 16GB RAM, and 512GB SSD.",
+      "highlights": ["Intel Core i5 12th Gen", "16GB DDR4 RAM", "512GB SSD", "Windows 11 Home"],
+      "specifications": {
+        "Processor": "Intel Core i5-1235U",
+        "RAM": "16GB DDR4",
+        "Storage": "512GB SSD",
+        "Display": "15.6-inch FHD",
+        "OS": "Windows 11 Home"
+      },
+      "rating": 4.4
+    },
+    {
+      "id": 2,
+      "category": "laptops",
+      "name": "Apple MacBook Air M2",
+      "brand": "Apple",
+      "image": "https://m.media-amazon.com/images/I/719C6bJv8jL._SX569_.jpg",
+      "price": 119900,
+      "discountPrice": 109900,
+      "description": "Ultra-thin MacBook Air powered by Apple M2 chip with 13.6-inch Retina display.",
+      "highlights": ["Apple M2 chip", "13.6-inch Liquid Retina Display", "8GB RAM", "256GB SSD"],
+      "specifications": {
+        "Processor": "Apple M2 chip",
+        "RAM": "8GB Unified Memory",
+        "Storage": "256GB SSD",
+        "Display": "13.6-inch Liquid Retina",
+        "OS": "macOS Ventura"
+      },
+      "rating": 4.7
+    },
+    {
+      "id": 3,
+      "category": "laptops",
+      "name": "HP Pavilion Gaming Laptop",
+      "brand": "HP",
+      "image": "https://m.media-amazon.com/images/I/71VlaIUD10L._SX679_.jpg",
+      "price": 85990,
+      "discountPrice": 74990,
+      "description": "Gaming laptop with AMD Ryzen 7, NVIDIA GTX 1650, 16GB RAM, and 1TB SSD.",
+      "highlights": ["Ryzen 7 processor", "GTX 1650 GPU", "16GB RAM", "1TB SSD"],
+      "specifications": {
+        "Processor": "AMD Ryzen 7 5800H",
+        "RAM": "16GB DDR4",
+        "Storage": "1TB SSD",
+        "Graphics": "NVIDIA GeForce GTX 1650",
+        "Display": "15.6-inch FHD 144Hz"
+      },
+      "rating": 4.3
+    },
+    {
+      "id": 4,
+      "category": "headphones",
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "brand": "Sony",
+      "image": "https://m.media-amazon.com/images/I/51aXvjzcukL._SL1500_.jpg",
+      "price": 34990,
+      "discountPrice": 29990,
+      "description": "Industry-leading wireless noise-canceling headphones with 30 hours of battery life.",
+      "highlights": ["Noise cancellation", "30-hour battery", "Touch controls", "Voice assistant"],
+      "specifications": {
+        "Type": "Over-ear",
+        "Connectivity": "Bluetooth 5.2",
+        "Battery Life": "30 hours",
+        "Charging": "USB-C",
+        "Weight": "250g"
+      },
+      "rating": 4.6
+    },
+    {
+      "id": 5,
+      "category": "watches",
+      "name": "Samsung Galaxy Watch 6",
+      "brand": "Samsung",
+      "image": "https://m.media-amazon.com/images/I/71sRBqqrOpL._SY450_.jpg",
+      "price": 36999,
+      "discountPrice": 32999,
+      "description": "Premium smartwatch with health monitoring, AMOLED display, and long battery life.",
+      "highlights": ["Super AMOLED display", "ECG monitoring", "5ATM water resistant", "GPS tracking"],
+      "specifications": {
+        "Display": "1.4-inch Super AMOLED",
+        "Battery": "40 hours",
+        "Water Resistance": "5ATM",
+        "Connectivity": "Bluetooth, Wi-Fi, GPS",
+        "Compatibility": "Android & iOS"
+      },
+      "rating": 4.5
+    },
+    {
+      "id": 6,
+      "category": "cameras",
+      "name": "Canon EOS 1500D DSLR Camera",
+      "brand": "Canon",
+      "image": "https://m.media-amazon.com/images/I/914hFeTU2-L._SX679_.jpg",
+      "price": 45990,
+      "discountPrice": 39990,
+      "description": "Entry-level DSLR with 24.1MP APS-C sensor and full HD video recording.",
+      "highlights": ["24.1MP APS-C sensor", "DIGIC 4+ processor", "Full HD recording", "Built-in Wi-Fi"],
+      "specifications": {
+        "Sensor": "24.1MP APS-C CMOS",
+        "Processor": "DIGIC 4+",
+        "Video": "1080p Full HD",
+        "Connectivity": "Wi-Fi, NFC",
+        "Lens Mount": "EF/EF-S"
+      },
+      "rating": 4.4
+    },
+    {
+      "id": 7,
+      "category": "tv",
+      "name": "LG 55-inch 4K Smart TV",
+      "brand": "LG",
+      "image": "https://www.lg.com/content/dam/channel/wcms/in/images/tv-images/new-features/55UA82006LA_2010x1334_1.jpg/_jcr_content/renditions/thum-1600x1062.jpeg",
+      "price": 79990,
+      "discountPrice": 69990,
+      "description": "55-inch UHD 4K Smart LED TV with webOS and AI ThinQ support.",
+      "highlights": ["55-inch 4K UHD", "AI ThinQ", "Dolby Vision", "WebOS Smart TV"],
+      "specifications": {
+        "Display": "55-inch 4K UHD LED",
+        "Resolution": "3840 x 2160",
+        "OS": "WebOS",
+        "Audio": "20W Dolby Atmos",
+        "Connectivity": "HDMI x3, USB x2, Wi-Fi"
+      },
+      "rating": 4.6
+    },
+    {
+      "id": 8,
+      "category": "speakers",
+      "name": "JBL Charge 5 Portable Speaker",
+      "brand": "JBL",
+      "image": "https://m.media-amazon.com/images/I/71N8si9jomL._UF1000,1000_QL80_.jpg",
+      "price": 16999,
+      "discountPrice": 13999,
+      "description": "Waterproof Bluetooth speaker with powerful bass and 20 hours of playtime.",
+      "highlights": ["20 hours playtime", "IP67 waterproof", "Bluetooth 5.1", "Built-in powerbank"],
+      "specifications": {
+        "Output Power": "30W",
+        "Battery Life": "20 hours",
+        "Charging": "USB-C",
+        "Waterproof Rating": "IP67",
+        "Weight": "960g"
+      },
+      "rating": 4.7
+    },
+    {
+      "id": 9,
+      "category": "watches",
+      "name": "Fitbit Versa 4 Smartwatch",
+      "brand": "Fitbit",
+      "image": "https://m.media-amazon.com/images/I/61jUiN1bCrL._SX569_.jpg",
+      "price": 24999,
+      "discountPrice": 21999,
+      "description": "Fitness smartwatch with heart rate monitoring, GPS, and Alexa built-in.",
+      "highlights": ["AMOLED display", "Heart rate & SpO2 tracking", "GPS + GLONASS", "Water resistant 50m"],
+      "specifications": {
+        "Display": "1.58-inch AMOLED",
+        "Battery": "6 days",
+        "Sensors": "Heart Rate, SpO2, GPS",
+        "Water Resistance": "5ATM",
+        "Compatibility": "Android & iOS"
+      },
+      "rating": 4.3
+    },
+    {
+      "id": 10,
+      "category": "mouse",
+      "name": "Logitech MX Master 3S Wireless Mouse",
+      "brand": "Logitech",
+      "image": "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Computer%20Accessories%20and%20Tablets%20Accessories/Images/258454_0_rmm57f.png?tr=w-640",
+      "price": 9999,
+      "discountPrice": 8499,
+      "description": "Ergonomic wireless mouse with MagSpeed scroll and customizable buttons.",
+      "highlights": ["Ergonomic design", "MagSpeed scrolling", "4000 DPI sensor", "USB-C rechargeable"],
+      "specifications": {
+        "Sensor": "4000 DPI Laser",
+        "Connectivity": "Bluetooth + USB Receiver",
+        "Battery Life": "70 days",
+        "Charging": "USB-C",
+        "Weight": "141g"
+      },
+      "rating": 4.8
+    },
+    {
+      "id": 11,
+      "category": "laptops",
+      "name": "Asus ROG Strix G17 Gaming Laptop",
+      "brand": "Asus",
+      "image": "https://img6.gadgetsnow.com/gd/images/products/additional/large/G392187_View_1/computer-laptop/laptops/asus-rog-strix-g17-g713ie-hx040w-amd-ryzen-7-4800h-17-3-inches-gaming-laptop-16gb-1tb-ssd-windows-11-eclipse-gray-2-4-kg-.jpg",
+      "price": 124990,
+      "discountPrice": 109990,
+      "description": "High-performance gaming laptop with AMD Ryzen 9, RTX 3060, and 17.3-inch display.",
+      "highlights": ["Ryzen 9 5900HX", "RTX 3060 GPU", "144Hz display", "1TB SSD"],
+      "specifications": {
+        "Processor": "AMD Ryzen 9 5900HX",
+        "GPU": "NVIDIA RTX 3060 6GB",
+        "RAM": "16GB DDR4",
+        "Storage": "1TB SSD",
+        "Display": "17.3-inch FHD 144Hz"
+      },
+      "rating": 4.7
+    },
+    {
+      "id": 12,
+      "category": "speakers",
+      "name": "Bose SoundLink Revolve+ II Speaker",
+      "brand": "Bose",
+      "image": "https://m.media-amazon.com/images/I/71g3dvFN4xL._SL1500_.jpg",
+      "price": 29900,
+      "discountPrice": 25990,
+      "description": "Portable 360° Bluetooth speaker with deep bass and water-resistant design.",
+      "highlights": ["360° sound", "Water resistant", "17 hours playtime", "Handle for portability"],
+      "specifications": {
+        "Output Power": "40W",
+        "Battery Life": "17 hours",
+        "Charging": "USB-C",
+        "Weight": "900g",
+        "Water Resistance": "IP55"
+      },
+      "rating": 4.6
+    },
+    {
+      "id": 13,
+      "category": "monitors",
+      "name": "Samsung Odyssey G5 Gaming Monitor",
+      "brand": "Samsung",
+      "image": "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Monitor/Images/305762_0_rao4xy.png?tr=w-640",
+      "price": 45999,
+      "discountPrice": 38999,
+      "description": "32-inch curved QHD gaming monitor with 144Hz refresh rate and FreeSync.",
+      "highlights": ["32-inch curved", "144Hz refresh rate", "1ms response time", "QHD resolution"],
+      "specifications": {
+        "Display": "32-inch QHD 2560x1440",
+        "Refresh Rate": "144Hz",
+        "Response Time": "1ms",
+        "Panel Type": "VA",
+        "Connectivity": "HDMI, DisplayPort"
+      },
+      "rating": 4.5
+    },
+    {
+      "id": 14,
+      "category": "tablets",
+      "name": "Kindle Paperwhite 11th Gen",
+      "brand": "Amazon",
+      "image": "https://images-cdn.ubuy.co.in/6679b0a609b8186232013882-amazon-kindle-paperwhite-11-gen-16gb.jpg",
+      "price": 14999,
+      "discountPrice": 12999,
+      "description": "6.8-inch glare-free e-reader with adjustable warm light and waterproof design.",
+      "highlights": ["6.8-inch display", "10 weeks battery", "Adjustable warm light", "Waterproof"],
+      "specifications": {
+        "Display": "6.8-inch glare-free",
+        "Resolution": "300 ppi",
+        "Storage": "8GB",
+        "Battery Life": "Up to 10 weeks",
+        "Water Resistance": "IPX8"
+      },
+      "rating": 4.7
+    },
+    {
+      "id": 15,
+      "category": "cameras",
+      "name": "GoPro HERO11 Black Action Camera",
+      "brand": "GoPro",
+      "image": "https://eshopi.com/wp-content/uploads/2024/09/51t6c5t0nDL._SX679_.jpg",
+      "price": 49990,
+      "discountPrice": 44990,
+      "description": "Action camera with 5.3K video, HyperSmooth stabilization, and waterproof build.",
+      "highlights": ["5.3K video recording", "HyperSmooth 5.0", "Waterproof 10m", "TimeWarp 3.0"],
+      "specifications": {
+        "Video Resolution": "5.3K at 60fps",
+        "Photo Resolution": "27MP",
+        "Water Resistance": "10m",
+        "Connectivity": "Wi-Fi, Bluetooth",
+        "Battery": "Enduro Rechargeable"
+      },
+      "rating": 4.6
+    },
+    {
+      "id": 16,
+      "category": "cameras",
+      "name": "Canon EOS 90D DSLR Camera",
+      "brand": "Canon",
+      "image": "https://img4.gadgetsnow.com/gd/images/products/additional/large/G369715_View_1/electronics/digital-cameras/canon-eos-90d-ef-s-18-135mm-f-3-5-f-5-6-is-usm-kit-lens-digital-slr-camera.jpg",
+      "price": 129999,
+      "discountPrice": 114999,
+      "description": "Professional DSLR with 32.5MP sensor and 4K video recording.",
+      "highlights": ["32.5MP sensor", "Dual Pixel AF", "4K UHD video", "Optical Viewfinder"],
+      "specifications": {
+        "Sensor": "32.5MP APS-C",
+        "Video": "4K UHD 30p",
+        "ISO": "100-25600",
+        "Lens Mount": "EF/EF-S",
+        "Connectivity": "Wi-Fi, Bluetooth"
+      },
+      "rating": 4.8
+    },
+    {
+      "id": 17,
+      "category": "tv",
+      "name": "LG OLED C2 55-inch Smart TV",
+      "brand": "LG",
+      "image": "https://img4.gadgetsnow.com/gd/images/products/additional/large/G389645_View_1/electronics/televisions/lg-oled55c2psc-55-inch-led-4k-3840-x-2160-pixels-tv.jpg",
+      "price": 159999,
+      "discountPrice": 134999,
+      "description": "4K OLED TV with Dolby Vision IQ and Dolby Atmos for cinematic experience.",
+      "highlights": ["4K OLED display", "Dolby Vision IQ", "Dolby Atmos", "AI ThinQ"],
+      "specifications": {
+        "Display": "55-inch OLED",
+        "Resolution": "4K Ultra HD",
+        "Refresh Rate": "120Hz",
+        "Sound": "Dolby Atmos",
+        "Smart OS": "WebOS"
+      },
+      "rating": 4.9
+    },
+    {
+      "id": 18,
+      "category": "tablets",
+      "name": "Apple iPad Air 5th Gen",
+      "brand": "Apple",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSmU1ZxnC_Xz5bRHz8BDKO07B_zHW3yvfqTADFVfs_jCGyt016CUMC_AttkjuDI_BmOiBZHlvU46wxj8s_yxGRxtGyvNDckZjaDQveY5ZCNKC-KofLoWl4i",
+      "price": 59900,
+      "discountPrice": 54900,
+      "description": "10.9-inch iPad Air with Apple M1 chip and support for Apple Pencil 2.",
+      "highlights": ["10.9-inch Liquid Retina", "Apple M1 chip", "Touch ID", "Apple Pencil support"],
+      "specifications": {
+        "Processor": "Apple M1",
+        "Display": "10.9-inch Liquid Retina",
+        "Storage": "64GB",
+        "Camera": "12MP Wide, 12MP Ultra Wide front",
+        "OS": "iPadOS 16"
+      },
+      "rating": 4.7
+    },
+    {
+      "id": 19,
+      "category": "tablets",
+      "name": "Samsung Galaxy Tab S9 Ultra",
+      "brand": "Samsung",
+      "image": "https://images.samsung.com/is/image/samsung/assets/in/tablets/galaxy-tab-s10-fe/buy/S10FE-Combo-KV_PC_1600x864.jpg?imbypass=true",
+      "price": 108999,
+      "discountPrice": 99999,
+      "description": "14.6-inch flagship tablet with Snapdragon 8 Gen 2 and S Pen.",
+      "highlights": ["14.6-inch AMOLED", "Snapdragon 8 Gen 2", "S Pen included", "120Hz refresh rate"],
+      "specifications": {
+        "Processor": "Snapdragon 8 Gen 2",
+        "Display": "14.6-inch Dynamic AMOLED 2X",
+        "RAM": "12GB",
+        "Storage": "256GB",
+        "OS": "Android 13"
+      },
+      "rating": 4.8
+    },
+    {
+      "id": 20,
+      "category": "smart-lights",
+      "name": "Philips Hue Smart LED Bulb Starter Kit",
+      "brand": "Philips",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTwkyZV2-mhRhoKnsDQPlfhBXulfNlYEpjaQVafyhU7XavlTDZnREvNRlviUIFv4K4BPJxTpPJIeFkHCFyWe0_Grs8FlYLOkoIfqsiKE6YVdlBQNVzH4RImfg",
+      "price": 8499,
+      "discountPrice": 6999,
+      "description": "Smart LED bulbs with Bluetooth and Zigbee support, compatible with Alexa and Google Assistant.",
+      "highlights": ["Smart lighting", "16 million colors", "Voice control", "Energy efficient"],
+      "specifications": {
+        "Type": "Smart LED Bulbs",
+        "Colors": "16 million",
+        "Connectivity": "Bluetooth, Zigbee",
+        "Compatibility": "Alexa, Google Assistant, Apple HomeKit",
+        "Lifetime": "25,000 hours"
+      },
+      "rating": 4.6
+    },
+    {
+      "id": 21,
+      "category": "headphones",
+      "name": "Bose QuietComfort 45",
+      "brand": "Bose",
+      "image": "https://m.media-amazon.com/images/I/71p2AUK3R9L._SL1500_.jpg",
+      "price": 32990,
+      "discountPrice": 29990,
+      "description": "Noise-canceling wireless headphones with balanced audio and 24-hour battery.",
+      "highlights": ["Noise cancellation", "24-hour battery", "Bluetooth connectivity", "Comfortable fit"],
+      "specifications": {
+        "Type": "Over-ear",
+        "Connectivity": "Bluetooth",
+        "Battery Life": "24 hours",
+        "Charging": "USB-C",
+        "Weight": "240g"
+      },
+      "rating": 4.6
+    },
+    {
+      "id": 22,
+      "category": "laptops",
+      "name": "Lenovo Legion 5 Pro Gaming Laptop",
+      "brand": "Lenovo",
+      "image": "https://m.media-amazon.com/images/I/81kL4vF1q5L._SX679_.jpg",
+      "price": 134990,
+      "discountPrice": 119990,
+      "description": "16-inch gaming laptop with Ryzen 7, RTX 3070, 16GB RAM, and 1TB SSD.",
+      "highlights": ["Ryzen 7 6800H", "RTX 3070 GPU", "16GB RAM", "1TB SSD"],
+      "specifications": {
+        "Processor": "AMD Ryzen 7 6800H",
+        "GPU": "NVIDIA RTX 3070",
+        "RAM": "16GB DDR5",
+        "Storage": "1TB SSD",
+        "Display": "16-inch QHD 165Hz"
+      },
+      "rating": 4.7
+    },
+    {
+      "id": 23,
+      "category": "watches",
+      "name": "Apple Watch Series 9",
+      "brand": "Apple",
+      "image": "https://m.media-amazon.com/images/I/71Mx6F4b7-L._SX522_.jpg",
+      "price": 45900,
+      "discountPrice": 41900,
+      "description": "Latest Apple smartwatch with health sensors and always-on Retina display.",
+      "highlights": ["Always-on Retina", "Blood Oxygen & ECG", "Fitness tracking", "Water resistant 50m"],
+      "specifications": {
+        "Display": "1.9-inch Retina",
+        "Battery": "18 hours",
+        "Sensors": "ECG, Blood Oxygen",
+        "Water Resistance": "50m",
+        "Compatibility": "iOS"
+      },
+      "rating": 4.8
+    },
+    {
+      "id": 24,
+      "category": "laptops",
+      "name": "Asus ZenBook 14 OLED Laptop",
+      "brand": "Asus",
+      "image": "https://m.media-amazon.com/images/I/81eE6T7Zf7L._SX679_.jpg",
+      "price": 99990,
+      "discountPrice": 94990,
+      "description": "14-inch ultra-slim laptop with OLED display, Intel i7, 16GB RAM, and 512GB SSD.",
+      "highlights": ["Intel i7 12th Gen", "14-inch OLED", "16GB RAM", "512GB SSD"],
+      "specifications": {
+        "Processor": "Intel i7-1255U",
+        "RAM": "16GB DDR4",
+        "Storage": "512GB SSD",
+        "Display": "14-inch OLED FHD",
+        "OS": "Windows 11 Home"
+      },
+      "rating": 4.7
+    },
+    {
+      "id": 25,
+      "category": "watches",
+      "name": "Samsung Galaxy Watch 5 Pro",
+      "brand": "Samsung",
+      "image": "https://m.media-amazon.com/images/I/71vB4pY8vZL._SX522_.jpg",
+      "price": 44999,
+      "discountPrice": 40999,
+      "description": "Premium smartwatch with GPS tracking, long battery life, and health monitoring.",
+      "highlights": ["GPS tracking", "Sleep & Heart rate monitoring", "Durable build", "5ATM water resistant"],
+      "specifications": {
+        "Display": "1.4-inch AMOLED",
+        "Battery": "80 hours",
+        "Water Resistance": "5ATM",
+        "Connectivity": "Bluetooth, Wi-Fi, GPS",
+        "Compatibility": "Android & iOS"
+      },
+      "rating": 4.6
+    },
+    {
+      "id": 26,
+      "category": "speakers",
+      "name": "Sony SRS-XB33 Portable Speaker",
+      "brand": "Sony",
+      "image": "https://m.media-amazon.com/images/I/71rFHPb8aOL._SX679_.jpg",
+      "price": 12999,
+      "discountPrice": 10999,
+      "description": "Waterproof Bluetooth speaker with EXTRA BASS, 24-hour battery life, and portable design.",
+      "highlights": ["EXTRA BASS", "24-hour battery", "Waterproof IP67", "Bluetooth connectivity"],
+      "specifications": {
+        "Output Power": "30W",
+        "Battery Life": "24 hours",
+        "Connectivity": "Bluetooth",
+        "Waterproof Rating": "IP67",
+        "Weight": "1.1kg"
+      },
+      "rating": 4.5
+    },
+    {
+      "id": 27,
+      "category": "headphones",
+      "name": "Sony WH-CH710N Noise Canceling Headphones",
+      "brand": "Sony",
+      "image": "https://m.media-amazon.com/images/I/71wHUz2C2nL._SX679_.jpg",
+      "price": 8990,
+      "discountPrice": 7490,
+      "description": "Wireless noise-canceling headphones with 35 hours of battery and quick charging.",
+      "highlights": ["Noise Cancellation", "35-hour battery", "Quick Charge", "Bluetooth connectivity"],
+      "specifications": {
+        "Type": "Over-ear",
+        "Connectivity": "Bluetooth",
+        "Battery Life": "35 hours",
+        "Charging": "USB-C",
+        "Weight": "235g"
+      },
+      "rating": 4.4
+    },
+    {
+      "id": 28,
+      "category": "monitors",
+      "name": "Dell UltraSharp U2723QE 27-inch 4K Monitor",
+      "brand": "Dell",
+      "image": "https://m.media-amazon.com/images/I/71aZ1v07TCL._SX679_.jpg",
+      "price": 54990,
+      "discountPrice": 49990,
+      "description": "27-inch 4K IPS monitor with HDR support, excellent color accuracy, and USB-C connectivity.",
+      "highlights": ["4K UHD", "IPS panel", "HDR support", "USB-C connectivity"],
+      "specifications": {
+        "Display": "27-inch 4K UHD",
+        "Resolution": "3840 x 2160",
+        "Refresh Rate": "60Hz",
+        "Connectivity": "HDMI, DisplayPort, USB-C",
+        "Color Accuracy": "99% sRGB"
+      },
+      "rating": 4.7
+    },
+    {
+      "id": 29,
+      "category": "laptops",
+      "name": "HP Spectre x360 14-inch Convertible Laptop",
+      "brand": "HP",
+      "image": "https://m.media-amazon.com/images/I/81P6M+XJtzL._SX679_.jpg",
+      "price": 124990,
+      "discountPrice": 114990,
+      "description": "2-in-1 laptop with OLED display, Intel i7, 16GB RAM, 512GB SSD, and touchscreen functionality.",
+      "highlights": ["Intel i7 12th Gen", "14-inch OLED", "Touchscreen", "16GB RAM"],
+      "specifications": {
+        "Processor": "Intel i7-1255U",
+        "RAM": "16GB DDR4",
+        "Storage": "512GB SSD",
+        "Display": "14-inch OLED FHD Touchscreen",
+        "OS": "Windows 11 Home"
+      },
+      "rating": 4.8
+    },
+    {
+      "id": 30,
+      "category": "watches",
+      "name": "Garmin Fenix 7X",
+      "brand": "Garmin",
+      "image": "https://m.media-amazon.com/images/I/71t7v18vZ3L._SX679_.jpg",
+      "price": 89999,
+      "discountPrice": 84999,
+      "description": "Rugged multisport GPS smartwatch with solar charging and advanced health tracking.",
+      "highlights": ["Solar charging", "Heart rate & SpO2 tracking", "GPS & Navigation", "Water resistant 100m"],
+      "specifications": {
+        "Display": "1.4-inch transflective",
+        "Battery": "Up to 28 days",
+        "Water Resistance": "100m",
+        "Sensors": "Heart rate, SpO2, GPS",
+        "Compatibility": "Android & iOS"
+      },
+      "rating": 4.8
+    }
+  ]
+}
